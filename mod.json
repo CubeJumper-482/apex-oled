@@ -1,0 +1,9 @@
+{
+  "geode": "6.2.0",
+  "gd": { "win": "2.2091" },
+  "id": "local.apex_oled",
+  "name": "Apex OLED",
+  "version": "v1.0.0",
+  "developer": "local",
+  "description": "Live level info on a SteelSeries OLED keyboard."
+}
